@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+earthengine-api
+google-api-python-client
+google-auth
+pydantic
+requests
